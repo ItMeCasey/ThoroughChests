@@ -15,8 +15,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LAUNCH = r"C:\Users\casey\.claude\tools\launch-isolated.ps1"
-SLOT = "C:/Users/casey/.claude/tools/gradle-slot.sh"
+LAUNCH = (__import__("os").path.expanduser("~") + '\\.claude\\tools\\launch-isolated.ps1')
+SLOT = (__import__("os").path.expanduser("~").replace("\\", "/") + '/.claude/tools/gradle-slot.sh')
 TIMEOUT = 900
 OPTIONS = (
     "pauseOnLostFocus:false\nonboardAccessibility:false\nskipMultiplayerWarning:true\njoinedFirstServer:true\ntutorialStep:none\n"
