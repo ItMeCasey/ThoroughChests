@@ -181,21 +181,16 @@ const ASSETS = {
     r.append(iconImg(104));
     r.append(el("div", {style: "display:flex;flex-direction:column;align-items:flex-start;gap:11px;flex:1"},
       half(pixelText("Thorough Chests", 8)),
-      el("div", {class: "tag", style: "font-size:16px"}, "Big chests that scroll and search. ", el("b", {}, "Upgrade them. Augment them.")),
-      el("div", {class: "meta", style: "gap:6px"},
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "Forge"),
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "NeoForge"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Five levels"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Six augments"))));
-    const row = el("div", {style: "display:flex;gap:8px"});
-    for (const g of [AUGMENTS[1], AUGMENTS[3], AUGMENTS[4]]) row.append(art(g[0], 54));
+      el("div", {class: "tag", style: "font-size:21px"}, "Big chests that scroll and search. ", el("b", {}, "Upgrade them. Augment them."))));
+    const row = el("div", {style: "display:flex;gap:8px;zoom:.5"});
+    for (const g of [AUGMENTS[1], AUGMENTS[3], AUGMENTS[4]]) row.append(art(g[0], 108));
     r.append(row);
   }],
   social: [1280, 640, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center";
     r.append(iconImg(220));
     r.append(pixelText("Thorough Chests", 9));
-    r.append(el("div", {class: "tag"}, "Scrolling chests, five levels and augments for Forge and NeoForge."));
+    r.append(el("div", {class: "tag"}, "Scrolling chests, five levels and augments."));
   }],
   features: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 70px;gap:40px";
@@ -209,9 +204,7 @@ const ASSETS = {
     for (const c of CARDS) cards.append(art("item/" + c + "_upgrade_card", 96));
     r.append(cards);
     r.append(el("div", {class: "meta"},
-      el("span", {class: "pill on"}, "Forge"), el("span", {class: "pill on"}, "NeoForge"),
-      el("span", {class: "pill"}, "Copper to netherite"), el("span", {class: "pill"}, "Every number in the config"),
-      el("span", {class: "pill"}, "MIT license")));
+      el("span", {class: "pill"}, "Copper to netherite"), el("span", {class: "pill"}, "Every number in the config")));
   }],
   levels: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px";
