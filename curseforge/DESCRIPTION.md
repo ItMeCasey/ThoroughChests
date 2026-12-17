@@ -1,5 +1,7 @@
 ![Thorough Chests](https://raw.githubusercontent.com/ItMeCasey/ThoroughChests/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/MNjsy6Yhz2)
+
 **Big chests that scroll and search, five levels from copper to netherite, and augments that compact, smelt, attract, feed and void items. For Forge and NeoForge.**
 
 Thorough Chests adds a chest with its own big inventory. It is one block, never a double chest, with the vanilla lid animation and sounds. Open it and you get a scrolling window with a search bar that fits any screen size. Upgrade cards move a chest up a level and keep what is inside, and one augment per chest makes it work for you.
