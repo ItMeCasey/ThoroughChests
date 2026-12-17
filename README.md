@@ -1,5 +1,7 @@
 # Thorough Chests
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/MNjsy6Yhz2) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/thoroughchests/)
+
 Chests with big scrolling inventories, five levels from copper to netherite, upgrade cards, and augments that compact, smelt, attract, feed and void items. For Minecraft on Forge and NeoForge (26.1.2, 26.2, 26.3), on both the client and the server.
 
 CurseForge project 1804333. Docs: https://itmecasey.com/wiki/thoroughchests/. Listing text: [`curseforge/DESCRIPTION.md`](curseforge/DESCRIPTION.md). Design: [`docs/DESIGN.md`](docs/DESIGN.md).
