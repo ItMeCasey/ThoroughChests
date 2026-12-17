@@ -1,0 +1,36 @@
+folder: ThoroughChests
+name: Thorough Chests
+discord: https://discord.gg/MNjsy6Yhz2
+summary: Big chests that scroll and search, five levels from copper to netherite, and augments that do the chores.
+intro: One block with a big inventory and a search bar. Upgrade cards raise it a level and keep what's inside, and an augment makes
+  it work for you.
+sections:
+- header: features
+  title: Features
+  text: '- **Five levels,** from 36 slots to 135.
+
+    - **Search** by name, `@mod` or `#tag`.
+
+    - **Augments** that compact, smelt, pull items in, feed you and your animals, or void overflow.
+
+    - **Automation:** hoppers and pipes reach every slot.'
+- header: compat
+  title: Compatibility
+  text: '- BEI, JEI and REI
+
+    - Show Me What This Is and Jade
+
+    - ModJS and KubeJS scripting'
+faq:
+- - How do I get the higher levels?
+  - Craft the copper chest, then use upgrade cards on it.
+- - Does it need another mod?
+  - No.
+- - Can I use it in my modpack?
+  - Yes.
+series: ItMeCasey
+related:
+- ThoroughEnderStorage
+- SlabAnything
+- BEI
+wiki: https://itmecasey.com/wiki/thoroughchests/
