@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-11-16
+Updated: 2026-12-13
 Summary: Thorough Chests (Forge and NeoForge, Minecraft 26.1.2, 26.2, 26.3) is code complete and self-tested on all six builds; viewer plugins and the wiki are written but not client-checked or deployed, nothing is pushed or released.
 Spend: none
 
@@ -57,5 +57,6 @@ Spend: none
 ## Release (Project Manager and Casey)
 - [x] GitHub repository created (w:1)
 - [x] CurseForge project created and id recorded: 1804333 (w:1)
+- [x] CurseForge gallery: 9 Diorama pictures uploaded and seen on the Media tab (w:2)
 - [ ] Push, CI green, tag 2026.11.1 and upload (w:2)
 - [ ] Wiki deployed (w:1)

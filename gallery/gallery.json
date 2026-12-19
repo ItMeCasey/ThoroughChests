@@ -1,0 +1,60 @@
+{
+  "curseforgeProject": "1804333",
+  "mediaPage": "https://authors.curseforge.com/#/projects/1804333/media",
+  "images": [
+    {
+      "file": "copper_chest.png",
+      "title": "Copper Chest",
+      "description": "Crafted from a vanilla chest and eight copper ingots. Its screen scrolls and has a search bar.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "iron_chest.png",
+      "title": "Iron Chest",
+      "description": "Made with an Iron Upgrade Card on a copper chest. Its screen scrolls and has a search bar.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "gold_chest.png",
+      "title": "Gold Chest",
+      "description": "Made with a Gold Upgrade Card on an iron chest. Its screen scrolls and has a search bar.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "diamond_chest.png",
+      "title": "Diamond Chest",
+      "description": "Made with a Diamond Upgrade Card on a gold chest. Its screen scrolls and has a search bar.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "netherite_chest.png",
+      "title": "Netherite Chest",
+      "description": "Made with a Netherite Upgrade Card on a diamond chest. Its screen scrolls and has a search bar.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "levels.png",
+      "title": "Five levels",
+      "description": "Copper, iron, gold, diamond and netherite, from left to right.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "augments_on_chests.png",
+      "title": "Augments on the lid",
+      "description": "The installed augment shows on the lid. From left to right: Compact, Furnace, Blast Furnace, Magnet, Feeder and Void.",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "augments.png",
+      "title": "Augments",
+      "description": "",
+      "uploaded": "2026-12-13"
+    },
+    {
+      "file": "upgrade_cards.png",
+      "title": "Upgrade cards",
+      "description": "",
+      "uploaded": "2026-12-13"
+    }
+  ]
+}
