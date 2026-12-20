@@ -52,12 +52,10 @@ public final class ModContent {
         }
         CHEST = new BlockEntityType<>(TcChestBlockEntity::new, Set.copyOf(CHESTS.values()));
         for (ChestLevel level : ChestLevel.values()) {
-            if (level != ChestLevel.COPPER) {
-                String name = level.id() + "_upgrade_card";
-                UpgradeCardItem card = new UpgradeCardItem(level, itemProps(name));
-                CARDS.put(level, card);
-                ITEMS.put(name, card);
-            }
+            String name = level.id() + "_upgrade_card";
+            UpgradeCardItem card = new UpgradeCardItem(level, itemProps(name));
+            CARDS.put(level, card);
+            ITEMS.put(name, card);
         }
         for (Augment augment : Augment.values()) {
             for (int l = 1; l <= augment.maxLevel(); l++) {

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.20
+
+- **Fixed off-by-one chest trim textures (#77):** Every chest tier (Copper, Iron, Gold, Diamond, Netherite) now displays its own matching trim texture instead of the tier below.
+- **Fixed vanilla Copper Chest recipe conflict (#78):** Changed the Thorough Copper Chest recipe to 4 copper ingots in a `+` pattern around a chest so it no longer collides with vanilla's copper chest recipe.
+- **Added Copper Upgrade Card (#76):** Added `copper_upgrade_card` (no bronze tier exists in Thorough Chests) with generated icon, item definition, model, lang entry, and recipe.
+- **Upgrade vanilla chests directly:** Using `copper_upgrade_card` on a placed vanilla chest upgrades it to a Thorough Copper Chest, and using `iron_upgrade_card` on a placed vanilla copper chest upgrades it to a Thorough Iron Chest, preserving facing, waterlogging, and contents.
+
 ## 2026.11.1
 
 First release. Minecraft 26.1.2, 26.2 and 26.3 on Forge and NeoForge.

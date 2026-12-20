@@ -6,8 +6,8 @@ The vanilla textures are read from the jar (the default is the dev jar Gradle le
 from it is copied into the repository except what is generated here.
 
 Chest textures: the vanilla chest texture (64x64) is kept as it is, and a two pixel frame is laid around every face of the lid and body.
-The frame takes its pixels from the vanilla block texture of the level below: Copper gets the vanilla planks look, Iron a copper
-frame, Gold an iron frame, Diamond a gold frame, Netherite a diamond frame. The outer ring is the same texture darkened the way the vanilla
+The frame takes its pixels from the vanilla block texture of the chest's own level: Copper gets a copper frame, Iron an iron
+frame, Gold a gold frame, Diamond a diamond frame, Netherite a netherite frame. The outer ring is the same texture darkened the way the vanilla
 chest outline is, the inner ring is lit from the top left. Item icons (upgrade cards, augments, lock) are drawn the same way from vanilla
 palettes. The textures are not approved art.
 """
@@ -25,11 +25,11 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "common", "src", "main", "resources", "assets", "thoroughchests", "textures")
 LEVELS = ["copper", "iron", "gold", "diamond", "netherite"]
 FRAME_SOURCE = {
-    "copper": "block/spruce_planks",
-    "iron": "block/copper_block",
-    "gold": "block/iron_block",
-    "diamond": "block/gold_block",
-    "netherite": "block/diamond_block",
+    "copper": "block/copper_block",
+    "iron": "block/iron_block",
+    "gold": "block/gold_block",
+    "diamond": "block/diamond_block",
+    "netherite": "block/netherite_block",
 }
 # Material that stands for a level on cards and augment rims.
 MATERIAL = {
@@ -101,7 +101,7 @@ def save(img, *parts):
     return path
 
 
-ITEM_TEXTURES = ["block/furnace_front_on", "block/blast_furnace_front_on", "block/crafting_table_top", "block/iron_block", "block/gold_block",
+ITEM_TEXTURES = ["block/furnace_front_on", "block/blast_furnace_front_on", "block/crafting_table_top", "block/copper_block", "block/iron_block", "block/gold_block",
                  "block/diamond_block", "block/netherite_block", "block/redstone_block", "block/obsidian"]
 AUGMENT_KINDS = (("compact", 1), ("furnace", 3), ("blast_furnace", 3), ("magnet", 3), ("feeder", 3), ("void", 1))
 
@@ -133,7 +133,7 @@ def main():
         save(frame_chest(base, vanilla.get(FRAME_SOURCE[level]), i + 1), "entity", "chest", f"{level}.png")
     v = {name.split("/")[-1]: vanilla.get(name) for name in ITEM_TEXTURES}
     entries = []
-    for tier in LEVELS[1:]:
+    for tier in LEVELS:
         icon = item_art.card(v, tier)
         save(icon, "item", f"{tier}_upgrade_card.png")
         entries.append((f"{tier}_upgrade_card", icon))

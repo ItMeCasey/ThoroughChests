@@ -213,10 +213,10 @@ def augment_icon(v, kind, level):
 # ---- cards ----
 
 def card(v, tier):
-    """The upgrade card: one silhouette for all four, in the color of the metal it upgrades to."""
-    src = {"iron": v["iron_block"], "gold": v["gold_block"], "diamond": v["diamond_block"], "netherite": v["netherite_block"]}[tier]
+    """The upgrade card: one silhouette for all five, in the color of the metal it upgrades to."""
+    src = {"copper": v["copper_block"], "iron": v["iron_block"], "gold": v["gold_block"], "diamond": v["diamond_block"], "netherite": v["netherite_block"]}[tier]
     dark, mid, light, high = tones(src)
-    arrow_color = {"iron": (236, 236, 244), "gold": (255, 232, 120), "diamond": (150, 255, 250), "netherite": (206, 160, 140)}[tier]
+    arrow_color = {"copper": (244, 178, 134), "iron": (236, 236, 244), "gold": (255, 232, 120), "diamond": (150, 255, 250), "netherite": (206, 160, 140)}[tier]
     arrow_shadow = shade(arrow_color, 0.55)
     face = shade(dark, 0.55)
     pal = {"O": OUTLINE, "D": dark, "M": mid, "L": light, "H": high, "F": face, "A": arrow_color, "S": arrow_shadow}

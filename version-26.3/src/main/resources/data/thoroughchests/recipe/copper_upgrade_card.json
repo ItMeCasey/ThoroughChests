@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XPX",
+    " X "
+  ],
+  "key": {
+    "X": "minecraft:copper_ingot",
+    "P": "minecraft:paper"
+  },
+  "result": {
+    "id": "thoroughchests:copper_upgrade_card",
+    "count": 1
+  }
+}

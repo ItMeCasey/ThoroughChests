@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "thoroughchests:item/copper_upgrade_card"
+  }
+}
