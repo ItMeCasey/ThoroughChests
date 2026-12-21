@@ -43,7 +43,7 @@ public final class Settings {
         }
         def("compact.interval_ticks", 20, 1, 1200, "Ticks between compaction passes of the Compact augment.");
         def("compact.max_crafts", 16, 1, 256, "Most crafts one compaction pass makes.");
-        def("compact.any_recipe", false, "true lets Compact use any uniform recipe that gives fewer items than it uses; false only uses recipes that can be crafted back.");
+        def("compact.any_recipe", true, "true lets Compact use one-way 2x2 and 3x3 recipes that give fewer items than they use (excluding accidental utility crafts like crafting tables); false only uses recipes that can be crafted back.");
         String[] speed = {"1.0", "2.0", "4.0"};
         String[] fuel = {"1.0", "0.75", "0.5"};
         int[] radius = {4, 8, 12};

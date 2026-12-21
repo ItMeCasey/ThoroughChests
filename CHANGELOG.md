@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.21
+
+- **One-way 2x2 and 3x3 compaction recipes:** Defaulted `compact.any_recipe` to `true` so non-reversible recipes (e.g. `4 primamateria:rock_chip -> 1 minecraft:cobblestone`, clay balls -> clay, quartz -> quartz block, snowballs -> snow, glowstone dust -> glowstone) compact automatically, with a built-in safeguard list blocking accidental utility crafts like `crafting_table`, `chest`, `furnace`, `barrel`, `bowl`, `stick`, and `ladder`.
+- **Upgrade overlay on chest front (#85):** Moved `AugmentPlateModel` to the front face of the chest body in the lower-left corner, staying fixed when the lid opens.
+
 ## 2026.12.20
 
 - **Fixed off-by-one chest trim textures (#77):** Every chest tier (Copper, Iron, Gold, Diamond, Netherite) now displays its own matching trim texture instead of the tier below.

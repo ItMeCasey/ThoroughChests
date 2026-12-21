@@ -94,6 +94,13 @@ class MachineryTest {
         assertFalse(Compaction.compacts(4, 8));
         assertTrue(Compaction.reversible(9, 9));
         assertFalse(Compaction.reversible(4, 1));
+        assertTrue(Compaction.isDeniedOneWay("minecraft:crafting_table"));
+        assertTrue(Compaction.isDeniedOneWay("minecraft:chest"));
+        assertFalse(Compaction.isDeniedOneWay("minecraft:cobblestone"));
+        assertFalse(Compaction.isDeniedOneWay("minecraft:clay"));
+        assertFalse(Compaction.isDeniedOneWay("minecraft:quartz_block"));
+        assertFalse(Compaction.isDeniedOneWay("minecraft:snow_block"));
+        assertFalse(Compaction.isDeniedOneWay("minecraft:glowstone"));
     }
 
     @Test

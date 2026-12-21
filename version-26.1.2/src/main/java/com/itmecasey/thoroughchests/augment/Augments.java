@@ -137,7 +137,8 @@ public final class Augments {
             if (result.isEmpty() || !Compaction.compacts(per, result.getCount()) || ItemStack.isSameItemSameComponents(result, one)) {
                 continue;
             }
-            if (!Settings.getBool("compact.any_recipe") && !reversible(level, result, one, per)) {
+            boolean rev = reversible(level, result, one, per);
+            if (!rev && (!Settings.getBool("compact.any_recipe") || Compaction.isDeniedOneWay(id(result)))) {
                 continue;
             }
             Compaction.Plan plan = Compaction.plan(have, per, result.getCount(), budget);
