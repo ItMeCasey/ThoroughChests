@@ -2,7 +2,7 @@
 
 ## 2026.12.22
 
-- **Fixed the upgrade icon on the chest front (#85):** it showed as a thin sliver on its edge. The whole icon now lies flat and upright on the front, in the lower-left corner.
+- **Fixed the upgrade icon on the chest front (#85):** it showed as a thin sliver on its edge. The whole icon now lies flat and upright on the front, in the lower-left corner, and is smaller (3x3 pixels instead of 4x4).
 
 ## 2026.12.21
 
