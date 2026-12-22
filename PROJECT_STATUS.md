@@ -63,4 +63,4 @@ Spend: none
 
 ## 2026.12.22
 - [x] Upgrade icon lies flat on the chest front (#85); all six builds compile, frames checked (w:1)
-- [ ] Released on GitHub, Maven and CurseForge (w:1)
+- [x] Released on GitHub, Maven and CurseForge (w:1)
