@@ -6,7 +6,7 @@ A chest holds one augment at a time. Level 1 goes into an empty augment slot. Le
 
 | Augment | What it does | Config keys |
 |---|---|---|
-| Compact | Every pass, crafts items that fill a 2x2 or 3x3 recipe (all the same item) down to the result, so ingots become blocks. By default only recipes that can be crafted back are used (planks do not become crafting tables); `compact.any_recipe` lifts that. | `compact.*` |
+| Compact | Every pass, crafts items that fill a 2x2 or 3x3 recipe (all the same item) down to the result, so ingots become blocks. Recipes that cannot be crafted back (clay balls into clay) are used too, except for utility blocks and items such as crafting tables, chests and sticks. Set `compact.any_recipe` to false to only use recipes that can be crafted back. | `compact.*` |
 | Furnace (1 to 3) | While the chest holds fuel, smelts one item at a time with furnace timing and puts the result back. Higher levels are faster and burn less fuel. | `furnace.speed.N`, `furnace.fuel_use.N` |
 | Blast Furnace (1 to 3) | The same with blasting recipes, so ores and metals. | `blast_furnace.speed.N`, `blast_furnace.fuel_use.N` |
 | Magnet (1 to 3) | Pulls item entities within a radius into the chest. | `magnet.radius.N`, `magnet.interval.N` |

@@ -53,7 +53,7 @@ Augments have no switches, no redstone mode and no filters (Casey: no interface 
 | Feeder | Feeds players (hunger) and friendly animals (heal, grow, breed) from food in the chest. | 1-3 | range, cadence per level |
 | Void | Destroys items that do not fit when inserted by automation (hoppers, pipes, magnet) and clears hoppers stuck on a full chest. | 1 | none |
 
-Compact decision (design): by default only compacts into results that can be crafted back into at least as many of the same items (ingots to blocks, not planks to crafting tables); `compact.any_recipe=true` allows any uniform recipe whose result has fewer items than it consumes. Filters protect either way.
+Compact decision (design, changed in 2026.12.21): by default (`compact.any_recipe=true`) compacts with any uniform recipe whose result has fewer items than it consumes, except results on the safeguard list in `Compaction` (crafting tables, chests, sticks and the like); `false` only allows results that can be crafted back into at least as many of the same items. Filters protect either way.
 Furnace details: fuel is any item with a fuel value (`fuelValues`), preferring items without a smelting recipe; an item is never both fuel and ingredient at once; fuel remainders (buckets) return to the chest; a finished item waits if there is no room. Time per item is the recipe time divided by the level's speed, and fuel burned per item is the recipe time times the level's fuel factor.
 
 

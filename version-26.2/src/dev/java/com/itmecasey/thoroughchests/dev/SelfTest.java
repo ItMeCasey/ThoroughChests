@@ -310,16 +310,20 @@ public final class SelfTest {
         be.setItem(0, stack(Items.IRON_INGOT, 18));
         be.setItem(1, stack(Items.OAK_PLANKS, 8));
         be.setItem(2, stack(Items.GOLD_INGOT, 5));
+        be.setItem(3, stack(Items.CLAY_BALL, 8));
         tick(be, 25);
         verdict("compact_off_without_augment", count(be, Items.IRON_BLOCK) == 0, "");
         augment(be, Augment.COMPACT, 1);
+        Settings.set("compact.any_recipe", false);
         tick(be, 25);
         verdict("compact_turns_ingots_into_blocks", count(be, Items.IRON_BLOCK) == 2 && count(be, Items.IRON_INGOT) == 0, "blocks=" + count(be, Items.IRON_BLOCK));
         verdict("compact_leaves_leftovers", count(be, Items.GOLD_INGOT) == 5, "");
-        verdict("compact_skips_recipes_that_cannot_be_crafted_back", count(be, Items.OAK_PLANKS) == 8, "planks=" + count(be, Items.OAK_PLANKS));
+        verdict("compact_skips_recipes_that_cannot_be_crafted_back", count(be, Items.CLAY_BALL) == 8 && count(be, Items.OAK_PLANKS) == 8,
+                "clay_balls=" + count(be, Items.CLAY_BALL) + " planks=" + count(be, Items.OAK_PLANKS));
         Settings.set("compact.any_recipe", true);
         tick(be, 25);
-        verdict("any_recipe_setting_compacts_planks", count(be, Items.OAK_PLANKS) == 0 && count(be, Items.CRAFTING_TABLE) == 2, "tables=" + count(be, Items.CRAFTING_TABLE));
+        verdict("any_recipe_setting_compacts_clay_balls", count(be, Items.CLAY_BALL) == 0 && count(be, Items.CLAY) == 2, "clay=" + count(be, Items.CLAY));
+        verdict("any_recipe_setting_never_makes_crafting_tables", count(be, Items.OAK_PLANKS) == 8 && count(be, Items.CRAFTING_TABLE) == 0, "planks=" + count(be, Items.OAK_PLANKS));
         Settings.reset();
         TcChestBlockEntity full = chest(p.offset(4, 0, 0), ChestLevel.COPPER);
         augment(full, Augment.COMPACT, 1);

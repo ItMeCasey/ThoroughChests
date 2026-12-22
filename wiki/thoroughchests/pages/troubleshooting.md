@@ -7,7 +7,7 @@ summary: Common questions.
 - Check that the augment is installed: the overlay on the lid shows it.
 - A furnace augment needs fuel in the chest that has no smelting recipe of its own (coal, charcoal, blocks of coal).
 - A Magnet only takes items that no longer have a pickup delay.
-- Compact only uses recipes that can be crafted back unless `compact.any_recipe` is true.
+- Compact never makes utility blocks and items such as crafting tables, chests and sticks. With `compact.any_recipe` set to false it only uses recipes that can be crafted back.
 
 ## Hoppers or pipes skip the chest
 
