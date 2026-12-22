@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.22
+
+- **Fixed the upgrade icon on the chest front (#85):** it showed as a thin sliver on its edge. The whole icon now lies flat and upright on the front, in the lower-left corner.
+
 ## 2026.12.21
 
 - **One-way 2x2 and 3x3 compaction recipes:** Defaulted `compact.any_recipe` to `true` so non-reversible recipes (e.g. `4 primamateria:rock_chip -> 1 minecraft:cobblestone`, clay balls -> clay, quartz -> quartz block, snowballs -> snow, glowstone dust -> glowstone) compact automatically, with a built-in safeguard list blocking accidental utility crafts like `crafting_table`, `chest`, `furnace`, `barrel`, `bowl`, `stick`, and `ladder`.

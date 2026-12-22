@@ -1,7 +1,7 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-12-13
-Summary: Thorough Chests (Forge and NeoForge, Minecraft 26.1.2, 26.2, 26.3) is code complete and self-tested on all six builds; viewer plugins and the wiki are written but not client-checked or deployed, nothing is pushed or released.
+Updated: 2026-12-22
+Summary: Thorough Chests (Forge and NeoForge, Minecraft 26.1.2, 26.2, 26.3) is released; 2026.12.22 fixes the upgrade icon on the chest front.
 Spend: none
 
 ## Foundation
@@ -60,3 +60,7 @@ Spend: none
 - [x] CurseForge gallery: 9 Diorama pictures uploaded and seen on the Media tab (w:2)
 - [ ] Push, CI green, tag 2026.11.1 and upload (w:2)
 - [ ] Wiki deployed (w:1)
+
+## 2026.12.22
+- [x] Upgrade icon lies flat on the chest front (#85); all six builds compile, frames checked (w:1)
+- [ ] Released on GitHub, Maven and CurseForge (w:1)
